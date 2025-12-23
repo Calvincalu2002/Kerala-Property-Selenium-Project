@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="testpkg.KpTestClass">
+        <methods>
+          <include name="clickTest"/>
+          <include name="setUp"/>
+          <include name="objcall"/>
+          <include name="setvaluesTest"/>
+        </methods>
+      </class> <!-- testpkg.KpTestClass -->
+      <class name="testpkg.KpHomeTestClass">
+        <methods>
+          <include name="textverify"/>
+          <include name="setUp"/>
+          <include name="addpropertyclickTest"/>
+          <include name="objcall"/>
+          <include name="verifytitletest"/>
+        </methods>
+      </class> <!-- testpkg.KpHomeTestClass -->
+      <class name="testpkg.KpAddPropertyTest">
+        <methods>
+          <include name="dropfilltest"/>
+          <include name="filltest"/>
+          <include name="setUp"/>
+          <include name="getAllDropdownsTest"/>
+          <include name="selectcounttest"/>
+          <include name="objcall"/>
+        </methods>
+      </class> <!-- testpkg.KpAddPropertyTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
